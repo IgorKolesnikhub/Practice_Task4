@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Калькулятор с тремя инпутами</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <h2>Калькулятор</h2>
+      <div class="inputs">
+        <input type="number" id="num1" placeholder="Первое число" step="any" />
+        <input type="number" id="num2" placeholder="Второе число" step="any" />
+      </div>
+      <div class="buttons">
+        <button class="Butt" onclick="calculate('+')">Сложение +</button>
+        <button class="Butt" onclick="calculate('-')">Вычитание −</button>
+        <button class="Butt" onclick="calculate('*')">Умножение ×</button>
+        <button class="Butt" onclick="calculate('/')">Деление ÷</button>
+      </div>
+      <div class="result" id="result">Результат: —</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
